@@ -1,0 +1,9 @@
+com/example/pedidos/service/PedidoServiceUnitTest.class
+com/example/pedidos/service/UsuarioServiceUnitTest.class
+com/example/pedidos/repository/ProductoRepositoryIntegrationTest.class
+com/example/pedidos/config/TestSecurityConfig.class
+com/example/pedidos/service/ProductoServiceUnitTest.class
+com/example/pedidos/service/ProductoServiceTest.class
+com/example/pedidos/repository/UsuarioRepositoryIntegrationTest.class
+com/example/pedidos/repository/PedidoRepositoryIntegrationTest.class
+com/example/pedidos/controller/AuthControllerIntegrationTest.class

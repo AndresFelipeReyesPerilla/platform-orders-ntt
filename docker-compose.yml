@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  platform-orders:
+    build: .
+    container_name: platform-orders-ntt
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+    volumes:
+      - h2data:/data
+    restart: always
+
+volumes:
+  h2data:
